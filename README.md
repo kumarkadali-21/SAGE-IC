@@ -30,23 +30,9 @@ SAGE-IC ingests a synchronous RGB888 raster, classifies pixels using a selectabl
 
 ## Architecture
 
-```text
-RGB888 + SOF/EOL/EOF/ABORT
-            │
-     pixel_interface ── protocol validation + raster/quadrant
-            │
-     colour_segmenter ── selectable rule A / rule B
-            │
-     zone_accumulator ── per-zone counts + normalized scores
-            │
-     sage_controller ── severity + temporal confirmation
-            │
-     pulse_generator ── four independent request pulse channels
-            │
-     fault_manager ── fail-safe inhibit / latched recovery
-            │
-       spray_out[3:0] (digital requests only)
-```
+<p align="center">
+  <img src="sage-ic-architecture.png" alt="SAGE-IC RTL Architecture" width="100%">
+</p>
 
 See [`docs/architecture.md`](docs/architecture.md), [`docs/interface_contract.md`](docs/interface_contract.md), and [`docs/physical_design.md`](docs/physical_design.md).
 
