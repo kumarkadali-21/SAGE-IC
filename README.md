@@ -36,6 +36,17 @@ SAGE-IC ingests a synchronous RGB888 raster, classifies pixels using a selectabl
 
 See [`docs/architecture.md`](docs/architecture.md), [`docs/interface_contract.md`](docs/interface_contract.md), and [`docs/physical_design.md`](docs/physical_design.md).
 ## Physical Design Results
+## Physical Design Gallery
+
+### Final Layout — Sky130A
+
+<p align="center">
+  <img src="docs/images/sage-ic-final-layout.png" alt="SAGE-IC final physical layout" width="100%">
+</p>
+
+<p align="center">
+  <em>Final KLayout-rendered design from the LibreLane implementation flow.</em>
+</p>
 
 **Target:** Sky130A · LibreLane · 25 MHz (40 ns clock)
 
