@@ -1,6 +1,13 @@
 <p align="center">
   <img src="sage-ic-banner.png.png" alt="SAGE-IC Project Banner" width="100%">
 </p>
+<p align="center">
+  <img src="https://img.shields.io/badge/RTL-Verilog-8A2BE2?style=for-the-badge&logo=amd&logoColor=white">
+  <img src="https://img.shields.io/badge/PDK-Sky130A-blue?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Physical%20Design-LibreLane-green?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Verification-Self--Checking-orange?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Version-V4-brightgreen?style=for-the-badge">
+</p>
 # SAGE-IC — Smart Agricultural Guidance & Evaluation IC
 
 **A configurable, four-zone RGB-stream processing RTL prototype for selective agricultural intervention.**
