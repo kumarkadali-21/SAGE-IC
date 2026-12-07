@@ -31,7 +31,7 @@ SAGE-IC ingests a synchronous RGB888 raster, classifies pixels using a selectabl
 ## Architecture
 
 <p align="center">
-  <img src="sage-ic-architecture.png" alt="SAGE-IC RTL Architecture" width="100%">
+  <img src="sage-ic-architecture.png.png" alt="SAGE-IC RTL Architecture" width="100%">
 </p>
 
 See [`docs/architecture.md`](docs/architecture.md), [`docs/interface_contract.md`](docs/interface_contract.md), and [`docs/physical_design.md`](docs/physical_design.md).
