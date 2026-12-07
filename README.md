@@ -41,7 +41,7 @@ See [`docs/architecture.md`](docs/architecture.md), [`docs/interface_contract.md
 ### Final Layout — Sky130A
 
 <p align="center">
-  <img src="docs/images/sage-ic-final-layout.png" alt="SAGE-IC final physical layout" width="100%">
+  <img src="docs/images/sage-ic-final-layout.png.png" alt="SAGE-IC final physical layout" width="100%">
 </p>
 
 <p align="center">
