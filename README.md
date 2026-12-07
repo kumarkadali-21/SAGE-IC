@@ -35,6 +35,38 @@ SAGE-IC ingests a synchronous RGB888 raster, classifies pixels using a selectabl
 </p>
 
 See [`docs/architecture.md`](docs/architecture.md), [`docs/interface_contract.md`](docs/interface_contract.md), and [`docs/physical_design.md`](docs/physical_design.md).
+## Physical Design Results
+
+**Target:** Sky130A · LibreLane · 25 MHz (40 ns clock)
+
+SAGE-IC was taken through the configured RTL-to-GDS physical-design flow. The following metrics are from the reported run `RUN_2026-12-07_07-08-27`.
+
+| Metric | Reported Result |
+|---|---:|
+| Standard-cell area | 13,780.7 µm² |
+| Core area | 25,036.5 µm² |
+| Die area | 30,708.4 µm² |
+| Routed wirelength | 22,872 µm |
+| Clock period | 40 ns |
+| Worst setup slack | +20.693 ns |
+| Setup violations | 0 |
+| Hold violations | 0 |
+| DRC violations | 0 reported |
+| Antenna violations | 0 reported |
+
+### Flow
+
+RTL → Synthesis → Floorplanning → Placement → CTS → Routing → Timing Analysis → GDS
+
+### Implementation Notes
+
+- Physical implementation was completed using the Sky130A platform and LibreLane.
+- The reported run produced final GDS and DEF views.
+- Zero reported DRC errors does not establish foundry signoff or manufacturing readiness.
+- Two floating nets and 446 lint warnings remain review items.
+- IR-drop analysis is not signoff-quality because the required source-location configuration was unavailable.
+- Timing and physical metrics are tool-run results and should be independently reviewed before being used as production claims.
+
 
 ## Repository map
 
