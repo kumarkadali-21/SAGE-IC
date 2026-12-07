@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="sage-ic-banner.png" alt="SAGE-IC Project Banner" width="100%">
+</p>
 # SAGE-IC — Smart Agricultural Guidance & Evaluation IC
 
 **A configurable, four-zone RGB-stream processing RTL prototype for selective agricultural intervention.**
