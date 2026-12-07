@@ -1,0 +1,42 @@
+{
+  "project": "SAGE-IC",
+  "version": "4.0.0",
+  "architecture": {
+    "pixel_format": "RGB888",
+    "resolution": [
+      128,
+      128
+    ],
+    "zones": 4,
+    "camera_interface": "synchronous pixel stream, SOF/EOL/EOF side-band flags",
+    "clock_mhz": 25,
+    "pdk": "sky130A",
+    "standard_cell_library": "sky130_fd_sc_hd",
+    "physical_top": "sage_ic_top",
+    "physical_signal_pins": 42,
+    "functional_top": "sage_ic_core"
+  },
+  "verification": {
+    "simulator": "Icarus Verilog 12.0",
+    "lint": "Verilator 5.020 -Wall: 0 warnings",
+    "synthesis_check": "Yosys: 0 problems, 0 latches, 184 flip-flops",
+    "result": "all unit, system and gate-level benches pass; 12/12 mutations caught"
+  },
+  "status": "RTL baseline has prior reported verification; V4 additions require independent HDL regression, lint, synthesis and physical-flow execution. Not tapeout signoff.",
+  "v4_geometry_contract": {
+    "default_resolution": [
+      128,
+      128
+    ],
+    "supported_constraints": [
+      "width and height >= 2",
+      "width and height even",
+      "pixels per quadrant is a power of two"
+    ],
+    "non_default_regression_resolution": [
+      32,
+      16
+    ],
+    "status": "V4 source and host-side checks prepared; HDL regression pending tool-equipped run"
+  }
+}

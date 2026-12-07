@@ -1,0 +1,25 @@
+name: SAGE-IC CI
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  rtl-regression:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install HDL tools
+        run: sudo apt-get update && sudo apt-get install -y iverilog verilator yosys python3-pip
+      - name: Python geometry contract tests
+        run: python3 -m unittest discover -s verification -p 'test_*.py' -v
+      - name: Geometry preflight (default and non-square)
+        run: |
+          python3 verification/geometry_contract.py --width 128 --height 128
+          python3 verification/geometry_contract.py --width 32 --height 16
+      - name: RTL lint
+        run: ./scripts/lint.sh
+      - name: RTL regression
+        run: ./scripts/simulate.sh
+      - name: Mutation testing
+        run: python3 verification/mutation_test.py

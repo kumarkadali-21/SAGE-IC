@@ -1,0 +1,19 @@
+# SAGE-IC -- LibreLane (Classic flow) configuration, Sky130A / sky130_fd_sc_hd
+# Variable names checked against librelane 3.0.17 (PyPI). v1.0 problems fixed:
+#   * PL_TARGET_DENSITY (fraction, deprecated) -> PL_TARGET_DENSITY_PCT (percent)
+#   * pin_order.cfg used '#' comment lines, which the pin-order parser reads as
+#     side markers / pin regexes -> the IO placement step would abort
+#   * SDC referenced ports that do not exist on the physical top
+DESIGN_NAME: sage_ic_top
+VERILOG_FILES: dir::../rtl/*.v
+CLOCK_PORT: clk
+CLOCK_PERIOD: 40          # ns, 25 MHz
+
+PNR_SDC_FILE: dir::constraints.sdc
+SIGNOFF_SDC_FILE: dir::constraints.sdc
+IO_PIN_ORDER_CFG: dir::pin_order.cfg
+
+pdk::sky130A:
+  FP_CORE_UTIL: 40
+  PL_TARGET_DENSITY_PCT: 50
+  MAX_FANOUT_CONSTRAINT: 8
